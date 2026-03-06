@@ -1,0 +1,144 @@
+body{
+    font-family: 'Cinzel', serif;
+    margin:0;
+    background:#0a0a0a;
+    color:#dddddd;
+}
+
+/* Header */
+
+header{
+    background:#111111;
+    color:#ff1a1a;
+    padding:25px;
+    text-align:center;
+    border-bottom:3px solid #ff0000;
+}
+
+header h1{
+    font-family:'UnifrakturCook', cursive;
+    font-size:40px;
+    letter-spacing:2px;
+}
+
+/* Navigation */
+
+nav{
+    background:#1a1a1a;
+    padding:12px;
+    text-align:center;
+    border-bottom:2px solid #ff0000;
+}
+
+nav a{
+    color:#eeeeee;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+    font-size:18px;
+}
+
+nav a:hover{
+    color:#ff0000;
+}
+
+/* Main container */
+
+.container{
+    width:80%;
+    margin:auto;
+    padding:25px;
+}
+
+/* Images */
+
+img{
+    max-width:100%;
+    border:2px solid #ff0000;
+    box-shadow:0 0 10px rgba(255,0,0,0.6);
+}
+
+/* Hero section */
+
+.hero{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.hero h2{
+    color:#ff1a1a;
+}
+
+/* Cards */
+
+.card{
+    background:#141414;
+    padding:25px;
+    margin:25px 0;
+    border-radius:6px;
+    border-left:5px solid #ff0000;
+    box-shadow:0 0 8px rgba(255,0,0,0.4);
+}
+
+.card h2{
+    color:#ff3333;
+}
+
+/* Footer */
+
+footer{
+    background:#111111;
+    color:#bbbbbb;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+    border-top:3px solid #ff0000;
+}
+
+/* Tables */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:#141414;
+}
+
+table, th, td{
+    border:1px solid #444;
+}
+
+th{
+    background:#1a1a1a;
+    color:#ff3333;
+}
+
+th, td{
+    padding:12px;
+    text-align:center;
+}
+
+/* Forms */
+
+form input, form select, form textarea{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    background:#1a1a1a;
+    border:1px solid #555;
+    color:#eee;
+}
+
+/* Buttons */
+
+button{
+    background:#990000;
+    color:white;
+    padding:12px 20px;
+    border:none;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+button:hover{
+    background:#ff0000;
+}
